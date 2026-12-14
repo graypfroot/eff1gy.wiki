@@ -10,9 +10,13 @@ works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon
 
 **setup**
 
-1. grab `Eff1gy-Link.3dsx` from the [latest release](https://github.com/graypfroot/eff1gy/releases/latest)
-2. put it in the `3ds` folder on your sd card
-3. open it from the homebrew launcher
+easiest: open FBI on the 3ds, go to remote install, scan qr code, and point it at this. it installs link to your home menu.
+
+<img src="https://raw.githubusercontent.com/graypfroot/eff1gy/main/public/link-qr.png" width="180" alt="QR code for Eff1gy Link">
+
+the desktop app shows the same code under consoles, get link.
+
+no FBI? grab `Eff1gy-Link.3dsx` from the [latest release](https://github.com/graypfroot/eff1gy/releases/latest), put it in the `3ds` folder on your sd card and open it from the homebrew launcher.
 
 **using it**
 
