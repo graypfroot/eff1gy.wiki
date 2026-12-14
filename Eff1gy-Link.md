@@ -2,6 +2,10 @@ eff1gy link is a tiny homebrew app for the 3ds. eff1gy on your pc opens the save
 
 works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon. cartridge or digital.
 
+also diamond, pearl and platinum ds cartridges plugged into the 3ds. heartgold, soulsilver and the gen 5 carts have an infrared chip in the way, those aren't in yet.
+
+writing to a ds cartridge: link backs up the old save first, reads every byte back after writing, and puts the old save back if anything doesn't match.
+
 **what you need**
 
 - a 3ds with custom firmware. if you don't have it, [3ds.hacks.guide](https://3ds.hacks.guide). eff1gy doesn't help with that part
