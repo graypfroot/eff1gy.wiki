@@ -24,7 +24,7 @@ no FBI? grab `Eff1gy-Link.3dsx` from the [latest release](https://github.com/gra
 
 **using it**
 
-open eff1gy link on the 3ds, then open eff1gy on your pc. your saves show up under consoles on the start screen. click one, edit, hit save, it goes straight back to the 3ds. then start the game.
+open eff1gy link on the 3ds, then open eff1gy on your pc. your saves show up under consoles on the start screen. the first time, eff1gy asks for the code on the console's screen so nobody else on your wi-fi can grab your saves. you only type it once. click one, edit, hit save, it goes straight back to the 3ds. then start the game.
 
 nothing shows up? some routers stop devices from finding each other. type the ip shown on the 3ds screen into the box under consoles and hit connect. eff1gy remembers it.
 
