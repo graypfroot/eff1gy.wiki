@@ -6,7 +6,7 @@ what it checks:
 
 - moves: level up, tm/tutor, egg moves, event moves
 - stats, ivs/evs, nature, ability, hidden abilities, gender
-- where it was caught: encounter tables for gen 3, 4, 5, x/y, gen 7, sword/shield and bdsp
+- where it was caught: encounter tables for gen 3, 4, 5, 6, 7, sword/shield and bdsp
 - balls, transfers between games, shiny locks
 - gen 3/4 pid/iv rng, gen 5 wild pids
 - events and mystery gifts (level, shiny, nature, ivs, ball)
@@ -14,7 +14,7 @@ what it checks:
 
 what it doesn't do yet:
 
-- encounters for omega ruby/alpha sapphire, let's go, legends arceus, scarlet/violet and z-a
+- encounters for let's go, legends arceus, scarlet/violet and z-a
 - matching a pokemon to the exact event card it came from
 - raid seeds
 
