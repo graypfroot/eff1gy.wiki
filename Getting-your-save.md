@@ -4,7 +4,7 @@ eff1gy edits save files. it doesn't pull them off a console for you, so you need
 
 **gb / gbc / gba / ds carts**: you need something that can read and write cart saves. a usb cart reader, or homebrew on a ds/3ds.
 
-**3ds**: Checkpoint or JKSM on a 3ds with homebrew. back up, edit, restore.
+**3ds**: easiest is [[Eff1gy Link]], it sends the save to eff1gy over wi-fi and back. Checkpoint or JKSM work too, back up, edit, restore.
 
 **switch**: also needs homebrew (JKSV or Checkpoint). there's no other way to get at switch saves.
 

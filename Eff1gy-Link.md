@@ -1,0 +1,25 @@
+eff1gy link is a tiny homebrew app for the 3ds. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around.
+
+works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon. cartridge or digital.
+
+**what you need**
+
+- a 3ds with custom firmware. if you don't have it, [3ds.hacks.guide](https://3ds.hacks.guide). eff1gy doesn't help with that part
+- the 3ds and your pc on the same wi-fi
+- the desktop app, the browser version can't do this
+
+**setup**
+
+1. grab `Eff1gy-Link.3dsx` from the [latest release](https://github.com/graypfroot/eff1gy/releases/latest)
+2. put it in the `3ds` folder on your sd card
+3. open it from the homebrew launcher
+
+**using it**
+
+open eff1gy link on the 3ds, then open eff1gy on your pc. your saves show up under consoles on the start screen. click one, edit, hit save, it goes straight back to the 3ds. then start the game.
+
+nothing shows up? some routers stop devices from finding each other. type the ip shown on the 3ds screen into the box under consoles and hit connect. eff1gy remembers it.
+
+before every save, link copies the old one to `sd:/eff1gy/backups` on the 3ds.
+
+nothing goes over the internet. eff1gy and your 3ds talk directly on your own wi-fi. no servers, not nintendo's and not ours.

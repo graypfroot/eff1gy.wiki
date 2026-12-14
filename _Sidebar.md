@@ -3,6 +3,7 @@
 - [[Installing]]
 - [[Getting your save]]
 - [[Emulator saves]]
+- [[Eff1gy Link]]
 - [[Legality check]]
 - [[Backups]]
 - [[Is my copy real]]
