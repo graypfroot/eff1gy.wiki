@@ -1,4 +1,4 @@
-eff1gy link is a tiny homebrew app for the 3ds. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around.
+eff1gy link is a tiny homebrew app for the 3ds and the switch. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around.
 
 works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon. cartridge or digital.
 
@@ -29,5 +29,15 @@ open eff1gy link on the 3ds, then open eff1gy on your pc. your saves show up und
 nothing shows up? some routers stop devices from finding each other. type the ip shown on the 3ds screen into the box under consoles and hit connect. eff1gy remembers it.
 
 before every save, link copies the old one to `sd:/eff1gy/backups` on the 3ds.
+
+**switch**
+
+works with every pokemon game on the switch that has a save: let's go, sword/shield, bdsp, legends arceus, scarlet/violet and z-a. needs atmosphere.
+
+1. grab `Eff1gy-Link.nro` from the [latest release](https://github.com/graypfroot/eff1gy/releases/latest)
+2. put it in the `switch` folder on your sd card
+3. open it from the homebrew menu. open it from a game (hold R while starting one) rather than the album, it needs the memory
+
+close the game whose save you want first. each switch user shows up on its own, so you can pick whose save. before every save link copies the old one to `sd:/eff1gy/backups`.
 
 nothing goes over the internet. eff1gy and your 3ds talk directly on your own wi-fi. no servers, not nintendo's and not ours.
