@@ -25,3 +25,11 @@ make sure it's the real save and not a save state, see [[Getting your save]]. if
 **something i caught normally gets flagged**
 
 that's a bug on my end. issue plus the save, please.
+
+**my save is corrupted / won't open / the game says the save is broken**
+
+file > holding an eff1gy, pick the save. it tries everything it knows: fixes checksums, rebuilds gen 3 saves from the best copy of each section, pulls gen 2 and gen 4 back from their backup copies, fixes the gen 5 checksum table, trims or fills files that are the wrong size, and fixes pokemon whose data is fine but checksum isn't.
+
+then it tells you what it fixed and what's gone. hit open it and save it somewhere new, the original file doesn't get touched.
+
+it can't bring back data that isn't anywhere in the file anymore. if both copies of something are wrecked, that part's gone.
