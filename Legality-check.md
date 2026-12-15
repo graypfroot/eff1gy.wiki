@@ -9,7 +9,7 @@ what it checks:
 - where it was caught: encounter tables for crystal, gen 3 through 7, let's go, sword/shield, bdsp, legends arceus, scarlet/violet and z-a
 - balls, transfers between games, shiny locks
 - gen 3/4 pid/iv rng, gen 5 wild pids
-- events and mystery gifts: matches each one to the exact card it came from, gen 3 through scarlet/violet, and checks it against that card (trainer, id, level, ball, shiny, nature, ivs, relearn moves). the editor shows which event it is
+- events and mystery gifts: matches each one to the exact card it came from, from gen 3 all the way to z-a, and checks it against that card (trainer, id, level, ball, shiny, nature, ivs, relearn moves). the editor shows which event it is
 - ribbons, tera types, memories, trainer info, pokerus
 
 what it doesn't do yet:
