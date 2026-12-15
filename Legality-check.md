@@ -9,13 +9,12 @@ what it checks:
 - where it was caught: encounter tables for crystal, gen 3 through 7, let's go, sword/shield, bdsp, legends arceus, scarlet/violet and z-a
 - balls, transfers between games, shiny locks
 - gen 3/4 pid/iv rng, gen 5 wild pids
-- events and mystery gifts (level, shiny, nature, ivs, ball)
+- events and mystery gifts: matches each one to the exact card it came from, gen 3 through scarlet/violet, and checks it against that card (trainer, id, level, ball, shiny, nature, ivs, relearn moves). the editor shows which event it is
 - ribbons, tera types, memories, trainer info, pokerus
 
 what it doesn't do yet:
 
 - exact spots and levels in legends arceus and scarlet/violet. outbreaks drop pokemon outside their usual spots and levels and the save doesn't say which ones came from one, so those only get checked by area
-- matching a pokemon to the exact event card it came from
 - raid seeds
 
 it gets tested against a pile of real saves, but it's not perfect. if it flags something you caught normally, that's a bug, [open an issue](https://github.com/graypfroot/eff1gy/issues/new?template=bug.yml) and attach the save if you can. same if it misses something that's obviously hacked.
