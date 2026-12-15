@@ -52,4 +52,10 @@ sword/shield, scarlet/violet, legends arceus and z-a. boxes only for now, not th
 
 link only touches the boxes it found, one whole slot at a time, and only slots that pass the game's own checksum. if the boxes in the game don't match the save you opened, it won't go live at all. save in the game and open that save again.
 
+**the code**
+
+the pairing code never goes over your wi-fi. link sends eff1gy a one-time challenge and eff1gy proves it knows the code without sending it, so someone on the same network can't grab it. five wrong codes in ten minutes locks link for five minutes.
+
+if eff1gy says link is too old, grab the newest Eff1gy-Link from the latest release and put it on the console again. older link apps don't do this and eff1gy won't talk to them anymore.
+
 nothing goes over the internet. eff1gy and your 3ds talk directly on your own wi-fi. no servers, not nintendo's and not ours.
