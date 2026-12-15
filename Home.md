@@ -13,4 +13,9 @@ not for competitive. please don't bring genned stuff into ranked or tournaments.
 - [[Is my copy real]]
 - [[Troubleshooting]]
 
+two more apps run on eff1gy's save code:
+
+- [eff1gy arca](https://github.com/graypfroot/eff1gy-arca), a free bank. park pokemon from any game and take them out in any other, with an optional cloud backup
+- [eff1gy bytte](https://github.com/graypfroot/eff1gy-bytte), trading. trade between two saves, with your arca bank, or with a friend over the internet using a short code. trade evolutions happen like a real trade
+
 found a bug? [open an issue](https://github.com/graypfroot/eff1gy/issues/new?template=bug.yml). say which game and what you did. attaching the save helps a ton if you're ok with that.
