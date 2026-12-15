@@ -40,4 +40,16 @@ works with every pokemon game on the switch that has a save: let's go, sword/shi
 
 close the game whose save you want first. each switch user shows up on its own, so you can pick whose save. before every save link copies the old one to `sd:/eff1gy/backups`.
 
+**editing a switch game while it's running**
+
+sword/shield, scarlet/violet, legends arceus and z-a. boxes only for now, not the party.
+
+1. close the game, open link like normal and open your save in eff1gy
+2. start the game and load in. press HOME and open eff1gy link from the album this time, so the game stays open behind it
+3. in eff1gy pick tools > edit boxes live in the game. it looks through the game's memory for your boxes, give it a few seconds
+4. edit. every box change goes straight into the game
+5. close link, go back to the game, save in the game
+
+link only touches the boxes it found, one whole slot at a time, and only slots that pass the game's own checksum. if the boxes in the game don't match the save you opened, it won't go live at all. save in the game and open that save again.
+
 nothing goes over the internet. eff1gy and your 3ds talk directly on your own wi-fi. no servers, not nintendo's and not ours.
