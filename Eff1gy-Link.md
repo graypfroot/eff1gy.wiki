@@ -1,4 +1,4 @@
-eff1gy link is a tiny homebrew app for the 3ds and the switch. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around.
+eff1gy link is a tiny homebrew app for the 3ds and the switch. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around. on a 3ds it also works over the internet, so you can edit from your phone (see below).
 
 works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon. cartridge or digital.
 
@@ -9,8 +9,7 @@ writing to a ds cartridge: link backs up the old save first, reads every byte ba
 **what you need**
 
 - a 3ds with custom firmware. if you don't have it, [3ds.hacks.guide](https://3ds.hacks.guide). eff1gy doesn't help with that part
-- the 3ds and your pc on the same wi-fi
-- the desktop app, the browser version can't do this
+- the 3ds and your pc on the same wi-fi, or internet mode to use your phone or any browser
 
 **setup**
 
@@ -29,6 +28,21 @@ open eff1gy link on the 3ds, then open eff1gy on your pc. your saves show up und
 nothing shows up? some routers stop devices from finding each other. type the ip shown on the 3ds screen into the box under consoles and hit connect. eff1gy remembers it.
 
 before every save, link copies the old one to `sd:/eff1gy/backups` on the 3ds.
+
+**over the internet, from your phone (3ds)**
+
+a browser can't reach a console on your wi-fi, so link can connect out to a relay instead. works from your phone or any browser, on any network.
+
+1. open eff1gy link on the 3ds and press Y. it shows an 8 character code on the top screen and a qr code on the bottom one
+2. scan the qr code with your phone's camera. or open [graypfroot.github.io/eff1gy](https://graypfroot.github.io/eff1gy/) anywhere and type the code under console
+3. the 3ds asks if it should let that phone in. press A
+4. pick a save, edit, save. it goes straight to the 3ds, and the old save gets backed up first like always
+
+press Y again to turn it off. you get a new code every time.
+
+everything between your phone and your 3ds is sealed with a key that comes from the code, and the code never goes to the relay. the relay only passes sealed messages along and keeps nothing, a session is gone a few minutes after link stops. a place that gets codes wrong 20 times in an hour is turned away for the hour, and even a right guess still needs someone to press A on the 3ds.
+
+switch is coming next.
 
 **switch**
 
@@ -58,4 +72,4 @@ the pairing code never goes over your wi-fi. link sends eff1gy a one-time challe
 
 if eff1gy says link is too old, grab the newest Eff1gy-Link from the latest release and put it on the console again. older link apps don't do this and eff1gy won't talk to them anymore.
 
-nothing goes over the internet. eff1gy and your 3ds talk directly on your own wi-fi. no servers, not nintendo's and not ours.
+on wi-fi nothing goes over the internet. eff1gy and your 3ds talk directly on your own network. internet mode goes through the relay above, and only when you press Y. never nintendo's servers, either way.
