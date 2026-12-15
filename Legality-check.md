@@ -6,7 +6,7 @@ what it checks:
 
 - moves: level up, tm/tutor, egg moves, event moves
 - stats, ivs/evs, nature, ability, hidden abilities, gender
-- where it was caught: encounter tables for crystal, gen 3 through 7, let's go, sword/shield, bdsp, legends arceus and z-a
+- where it was caught: encounter tables for crystal, gen 3 through 7, let's go, sword/shield, bdsp, legends arceus, scarlet/violet and z-a
 - balls, transfers between games, shiny locks
 - gen 3/4 pid/iv rng, gen 5 wild pids
 - events and mystery gifts (level, shiny, nature, ivs, ball)
@@ -14,7 +14,7 @@ what it checks:
 
 what it doesn't do yet:
 
-- encounters for scarlet/violet
+- exact spots and levels in legends arceus and scarlet/violet. outbreaks drop pokemon outside their usual spots and levels and the save doesn't say which ones came from one, so those only get checked by area
 - matching a pokemon to the exact event card it came from
 - raid seeds
 
