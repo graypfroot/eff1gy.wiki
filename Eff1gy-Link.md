@@ -1,4 +1,4 @@
-eff1gy link is a tiny homebrew app for the 3ds and the switch. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around. on a 3ds it also works over the internet, so you can edit from your phone (see below).
+eff1gy link is a tiny homebrew app for the 3ds and the switch. eff1gy on your pc opens the save straight off your 3ds over wi-fi, you edit, and it goes right back. no copying files around. it also works over the internet, so you can edit from your phone (see below).
 
 works with x, y, omega ruby, alpha sapphire, sun, moon, ultra sun and ultra moon. cartridge or digital.
 
@@ -29,20 +29,20 @@ nothing shows up? some routers stop devices from finding each other. type the ip
 
 before every save, link copies the old one to `sd:/eff1gy/backups` on the 3ds.
 
-**over the internet, from your phone (3ds)**
+**over the internet, from your phone**
 
 a browser can't reach a console on your wi-fi, so link can connect out to a relay instead. works from your phone or any browser, on any network.
 
-1. open eff1gy link on the 3ds and press Y. it shows an 8 character code on the top screen and a qr code on the bottom one
+1. open eff1gy link on the 3ds or switch and press Y. it shows an 8 character code and a qr code
 2. scan the qr code with your phone's camera. or open [graypfroot.github.io/eff1gy](https://graypfroot.github.io/eff1gy/) anywhere and type the code under console
-3. the 3ds asks if it should let that phone in. press A
-4. pick a save, edit, save. it goes straight to the 3ds, and the old save gets backed up first like always
+3. the console asks if it should let that phone in. press A
+4. pick a save, edit, save. it goes straight to the console, and the old save gets backed up first like always
 
 press Y again to turn it off. you get a new code every time.
 
-everything between your phone and your 3ds is sealed with a key that comes from the code, and the code never goes to the relay. the relay only passes sealed messages along and keeps nothing, a session is gone a few minutes after link stops. a place that gets codes wrong 20 times in an hour is turned away for the hour, and even a right guess still needs someone to press A on the 3ds.
+everything between your phone and your console is sealed with a key that comes from the code, and the code never goes to the relay. the relay only passes sealed messages along and keeps nothing, a session is gone a few minutes after link stops. a place that gets codes wrong 20 times in an hour is turned away for the hour, and even a right guess still needs someone to press A on the console.
 
-switch is coming next.
+switch can't connect? check the date in its settings. if it's wrong the secure connection fails, and link tells you so on screen.
 
 **switch**
 
@@ -52,7 +52,7 @@ works with every pokemon game on the switch that has a save: let's go, sword/shi
 2. put it in the `switch` folder on your sd card
 3. open it from the homebrew menu. open it from a game (hold R while starting one) rather than the album, it needs the memory
 
-close the game whose save you want first. each switch user shows up on its own, so you can pick whose save. before every save link copies the old one to `sd:/eff1gy/backups`.
+close the game whose save you want first. each switch user shows up on its own, so you can pick whose save. more than six saves? left and right scroll through them. before every save link copies the old one to `sd:/eff1gy/backups`.
 
 **editing a switch game while it's running**
 
@@ -72,4 +72,4 @@ the pairing code never goes over your wi-fi. link sends eff1gy a one-time challe
 
 if eff1gy says link is too old, grab the newest Eff1gy-Link from the latest release and put it on the console again. older link apps don't do this and eff1gy won't talk to them anymore.
 
-on wi-fi nothing goes over the internet. eff1gy and your 3ds talk directly on your own network. internet mode goes through the relay above, and only when you press Y. never nintendo's servers, either way.
+on wi-fi nothing goes over the internet. eff1gy and your console talk directly on your own network. internet mode goes through the relay above, and only when you press Y. never nintendo's servers, either way.
