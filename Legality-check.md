@@ -2,6 +2,8 @@ tools > check legality (ctrl+l) goes through everything in the save. the editor 
 
 make legal fixes what it can, then shows you what it changed. you can undo any of it.
 
+importing showdown sets with "make legal" on goes further: it works out how you could really have gotten that pokemon (caught, hatched or from an event) and picks whichever keeps the most of your set. if a move had to go or it just can't be legal in that game, it says so.
+
 what it checks:
 
 - moves: level up, tm/tutor, egg moves, event moves
