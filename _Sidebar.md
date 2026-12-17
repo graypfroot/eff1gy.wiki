@@ -17,3 +17,4 @@
 
 - [Arca](https://github.com/graypfroot/eff1gy-arca)
 - [Bytte](https://github.com/graypfroot/eff1gy-bytte)
+- [Samle](https://github.com/graypfroot/eff1gy-samle)
