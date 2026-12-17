@@ -14,6 +14,8 @@ if it says the app is damaged, it isn't. run this in terminal and open it again:
 
 mac doesn't auto update (that needs a paid apple account). when there's a new version a download button shows up in the bottom right.
 
+to check for a new version right now, it's in help > about eff1gy, or help > check for updates. arca, bytte and samle have it under about.
+
 **linux**
 
 ubuntu, debian, mint, pop and friends: grab the .deb and
