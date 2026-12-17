@@ -1,14 +1,17 @@
 save editor for the main series pokemon games, red/blue all the way up to scarlet/violet and legends z-a. runs on windows, mac, linux, or in a browser on your phone.
 
-it's free. no ads, no account, no tracking. it talks to github to check for updates, and to the link relay only when you connect a 3ds or switch over the internet. if you paid someone for it, you got scammed.
+it's free. no ads, no account, no tracking. it talks to github for updates and for link when you install it on a switch, and to the link relay only when you connect a 3ds or switch over the internet. if you paid someone for it, you got scammed.
 
 not for competitive. please don't bring genned stuff into ranked or tournaments.
 
 - [[Installing]]
 - [[Getting your save]]
+- [[Editing]]
+- [[Tools]]
 - [[Emulator saves]]
 - [[Eff1gy Link]]
 - [[Legality check]]
+- [[Plugins]]
 - [[Backups]]
 - [[Is my copy real]]
 - [[Troubleshooting]]

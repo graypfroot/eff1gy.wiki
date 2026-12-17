@@ -2,6 +2,8 @@
 
 - [[Installing]]
 - [[Getting your save]]
+- [[Editing]]
+- [[Tools]]
 - [[Emulator saves]]
 - [[Eff1gy Link]]
 - [[Legality check]]

@@ -6,7 +6,7 @@ eff1gy edits save files. it doesn't pull them off a console for you, so you need
 
 **3ds**: easiest is [[Eff1gy Link]], it sends the save to eff1gy over wi-fi and back. Checkpoint or JKSM work too, back up, edit, restore.
 
-**switch**: also needs homebrew (JKSV or Checkpoint). there's no other way to get at switch saves.
+**switch**: [[Eff1gy Link]] again, straight to eff1gy and back. JKSV or Checkpoint work too. all of them need custom firmware, there's no other way to get at switch saves.
 
 eff1gy never talks to nintendo's servers. no online, no home, none of that, and that's not changing.
 
