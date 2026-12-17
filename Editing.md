@@ -3,8 +3,9 @@ open a save, click a pokemon, change things, save. the tabs on the left are main
 **boxes**
 
 - drag a pokemon to move it. hold ctrl (option on mac) while dragging to copy it instead
-- right click a slot for copy, paste, export, make legal and delete
-- find searches every box by name or nickname
+- or cut it and paste it into the slot you want, if dragging is a pain. on a phone too
+- right click a slot for cut, copy, paste, export, make legal and delete
+- find searches every box by name or nickname. press enter to go to the next one it found
 - copy works between games. copy in one save, open another, paste. it gets converted for that game and eff1gy says what had to stay behind (moves, items). eggs only paste into the same kind of game
 - import and export single pokemon (file menu) as .pk1 to .pk9, .pb7, .pb8, .pa8 and .pa9
 
@@ -31,12 +32,13 @@ the raw bytes of the save, one block at a time. for people who know what they're
 | ctrl+o, ctrl+s, ctrl+w | open, save, close |
 | ctrl+z, ctrl+y | undo, redo |
 | ctrl+n, delete | new pokemon, delete |
-| ctrl+c, ctrl+v | copy, paste |
+| ctrl+x, ctrl+c, ctrl+v | cut, copy, paste |
 | ctrl+shift+c, ctrl+shift+v | copy as a showdown set, import showdown sets |
 | ctrl+f | find |
 | ctrl+left, ctrl+right | previous box, next box |
 | ctrl+1 to ctrl+5 | boxes, trainer, bag, blocks, events |
 | ctrl+b, ctrl+l | batch edit, check legality |
+| ctrl+plus, ctrl+minus, ctrl+0 | zoom in, zoom out, normal size (desktop app) |
 | ctrl+, | settings |
 
 **settings worth knowing**
@@ -45,3 +47,6 @@ the raw bytes of the save, one block at a time. for people who know what they're
 - what a new pokemon starts with: level, ball, language
 - app language. names of pokemon, moves and items stay in english for now
 - dark or light, and how big the boxes are
+- zoom, high contrast and easier fonts. those are on the [[Accessibility]] page
+
+everything works without a mouse too, the keys for that are on the [[Accessibility]] page.

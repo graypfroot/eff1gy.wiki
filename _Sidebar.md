@@ -4,6 +4,7 @@
 - [[Getting your save]]
 - [[Editing]]
 - [[Tools]]
+- [[Accessibility]]
 - [[Emulator saves]]
 - [[Eff1gy Link]]
 - [[Legality check]]

@@ -8,6 +8,7 @@ not for competitive. please don't bring genned stuff into ranked or tournaments.
 - [[Getting your save]]
 - [[Editing]]
 - [[Tools]]
+- [[Accessibility]]
 - [[Emulator saves]]
 - [[Eff1gy Link]]
 - [[Legality check]]
