@@ -42,7 +42,7 @@ for when the console isn't on the same wi-fi, or you want to use your phone. lin
 
 press Y again to turn it off. you get a new code every time.
 
-everything between you and your console is sealed with a key that comes from the code, and the code never goes to the relay. the relay only passes sealed messages along and keeps nothing, a session is gone a few minutes after link stops. a place that gets codes wrong 20 times in an hour is turned away for the hour, and even a right guess still needs someone to press A on the console.
+everything between you and your console is sealed with a key that comes from the code, and the code never goes to the relay. the relay only passes sealed messages along and keeps nothing but daily totals (how many sessions, how many phones connected, how much data went each way). a session is gone a few minutes after link stops. a place that gets codes wrong 20 times in an hour is turned away for the hour, and even a right guess still needs someone to press A on the console.
 
 switch can't connect? check the date in its settings. if it's wrong the secure connection fails, and link tells you so on screen.
 
